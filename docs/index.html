@@ -153,7 +153,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <a href="#memory">Memory</a>
       <a href="#beyond">Beyond</a>
       <a href="#features">All features</a>
-      <a href="free.html">Free edition</a>
       <a href="https://github.com/Vodozine/vo-coder">GitHub</a>
     </nav>
   </div>
@@ -183,7 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="wrap">
     <div class="story reveal">
       <div class="quote">"Your idea deserves a try. Let's make something and see what happens."</div>
-      <p>I built what is now VodoMation the way I made music: <b>without first checking how everyone else does it.</b> No research first, no copying the market. Just the idea, built until it works, and only afterwards a look around to see what others did.</p>
+      <p>I built what is now VodoMation <b>without first checking how everyone else does it.</b> No research first, no copying the market. Just the idea, built until it works, and only afterwards a look around to see what others did.</p>
       <p>Sometimes I reinvent the wheel. More often I end up somewhere nobody else went: a coding harness that grew into a <b>3D world</b>, a <b>music studio with a mixing console you can sit at</b>, a <b>live visual stage</b>, a <b>smart-home twin</b> and a <b>team of AI agents</b> you can watch flying to the files they're editing.</p>
       <p>It started as the <b>tool shed</b>: interchangeable models picking up tools and getting to work. Its roots are in <b>Vodomation OS</b>, a custom Linux desktop where applications grow with you. The project, then called Vo-Coder, was rebuilt from scratch to bring that idea to Windows, macOS and Linux. I use it every day, and every workflow, every screen and every piece of logic in it comes from that use.</p>
     </div>
@@ -212,6 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <figure class="reveal"><div class="frame"><img class="crop" src="img/pro/world-studios.png" alt="The six studio platforms: video, audio, 3D, image, label and web page"><div class="hud"><span>Studio platforms</span></div></div><figcaption>The studio platforms, each connected to its own editor.</figcaption></figure>
     </div>
     <figure class="reveal" style="margin-top:22px"><div class="frame"><img src="img/pro/about-world.png" alt="A larger project world with agents at work"></div></figure>
+    <figure class="reveal" style="margin-top:22px"><div class="frame"><img src="img/pro/world-explore.webp" width="1919" height="1079" loading="lazy" alt="Walking down a street of code towers in the project world, with the agents' ships hovering overhead"><div class="hud"><span>Exploring on foot</span></div></div><figcaption>Explore mode: walk the streets of your own source tree while your agents circle overhead.</figcaption></figure>
   </div>
 </section>
 
@@ -253,7 +253,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <ul class="points">
           <li><b>ChatGPT sign-in:</b> Use your ChatGPT Plus, Pro or Business plan directly. Choose <b>Sign in with ChatGPT</b> under Settings &rarr; Sign-in &amp; API keys, then select ChatGPT in the model picker. No OpenAI API key or Codex CLI install needed.</li>
           <li><b>Cloud APIs:</b> Anthropic, OpenAI, Google Gemini, OpenRouter, xAI, Z.ai, NVIDIA.</li>
-          <li><b>Local:</b> Ollama, LM Studio, llama.cpp and FLM on an NPU, with named endpoints across your machines.</li>
+          <li><b>Local:</b> Ollama, LM Studio, llama.cpp, Strata and FLM on an NPU, with named endpoints across your machines.</li>
           <li><b>Light on small models:</b> a local model starts with only a few tools and a list of tool categories. It opens one category, such as audio or web, without reading the rest, so its context window stays free for the work.</li>
           <li><b>Tool scripts:</b> a model can run several tools in one step by writing a short script, and gets back one answer. The script runs in a sealed sandbox with no access to files or the network, and every tool it calls asks for approval as usual.</li>
           <li><b>CLIs:</b> Claude Code, Codex, OpenCode, Kimi, Muse and Antigravity run with their own login, so there's no key to store.</li>
@@ -323,7 +323,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div class="reveal">
         <h3>Label &amp; packaging</h3>
         <p style="color:var(--dim)">Packaging labels with layers, barcodes and templates, a 3D mockup and a print-ready dieline, with Design AI that edits the artwork for you.</p>
-        <figure><div class="frame"><img src="img/pro/design-label.png" alt="Label designer with Design AI, tools, canvas and properties"></div></figure>
+        <figure><div class="frame"><img src="img/pro/label-design.webp" width="1919" height="952" loading="lazy" alt="Label studio design canvas: a layered cap label with Design AI, drawing tools, layers and text properties"><div class="hud"><span>Design</span></div></div></figure>
+        <figure style="margin-top:14px"><div class="frame"><img src="img/pro/label-mockup.webp" width="1918" height="952" loading="lazy" alt="Label studio 3D mockup: a printed tube label with the cap off, beside the container dimensions, print margins and surface settings"><div class="hud"><span>3D mockup</span></div></div></figure>
       </div>
     </div>
 
@@ -386,13 +387,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="tile"><div class="t-head"><span class="t-title">Smart home twin</span></div><p>The Vodomation hub: a 3D house, live device readings, Zigbee, MQTT, automations and energy.</p></div>
       </div>
     </div>
-    <figure class="reveal" style="margin-top:34px"><div class="frame"><img src="img/pro/settings.png" alt="Settings: models, knowledge, tools, workspace, system"><div class="hud"><span>Settings</span></div></div><figcaption>Everything on one page, with a tutorial to walk you through it.</figcaption></figure>
+    <div id="local-models" class="split reveal" style="margin-top:44px;scroll-margin-top:90px" aria-labelledby="local-models-title">
+      <figure style="align-self:start"><div class="frame"><img src="img/local-models.webp" width="1600" height="1624" loading="lazy" alt="Local models page: the model running now, whether learning helps, what it learned, system readings, a coding benchmark and servers"><div class="hud"><span>Local models · experimental</span></div></div><figcaption>A freshly loaded model: the comparison stays empty until it has done real work.</figcaption></figure>
+      <div>
+        <h3 id="local-models-title">Local models that learn <span style="display:inline-block;vertical-align:middle;margin-left:8px;padding:3px 9px;border:1px solid #e8a33d;border-radius:999px;color:#e8a33d;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase">Experimental</span></h3>
+        <p class="intro" style="font-size:16px;margin-bottom:14px">Small local models make the same mistakes again and again. Here, a local model can keep what worked: when it gets a multi-step job right, it can save that workflow as its own tool, or write itself a short note, and use it next time instead of working it out from scratch.</p>
+        <p class="intro" style="font-size:16px;margin-bottom:18px"><b>This is experimental and still in active development.</b> It is not yet proven that learning makes every model better, so the page measures it rather than assuming it, and the numbers, the benchmark and the way lessons are chosen will keep changing.</p>
+        <ul class="points">
+          <li><b>Running now:</b> which model is loaded, on which server, with how much context, and which of your agents have learning switched on. With it off, an agent gets the plain model: no saved tools and nothing learned before.</li>
+          <li><b>Is learning helping?</b> Every turn counts as either before learning or with learning. The page compares tasks finished, tasks per million tokens and tool errors, and only gives a verdict once there are enough finished tasks to compare.</li>
+          <li><b>What it learned:</b> each saved tool and note, how often it is used and its code. Remove any of them, or make the model forget everything.</li>
+          <li><b>Benchmark:</b> four coding tasks, each run first with nothing learned and then with what it learned that round; hidden checks score every run. One task is never coached on, to show whether lessons carry over. When a run fails, a stronger model suggests a lesson and you decide which lessons the model keeps. Runs use temporary folders, and the model's own tools and notes are backed up and put back afterwards.</li>
+          <li><b>Servers:</b> llama.cpp, Strata, Ollama, LM Studio and FLM endpoints across your machines, with live status and CPU, memory and GPU readings.</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="reveal" style="margin:44px auto 0;max-width:980px"><div class="frame"><img src="img/pro/settings.webp" width="1600" height="1611" loading="lazy" alt="The whole Settings page: models and intelligence, knowledge and tools, your workspace, system and access"><div class="hud"><span>Settings</span></div></div><figcaption>Everything on one page, with a tutorial to walk you through it.</figcaption></figure>
     <div id="messages" class="split rev" style="margin-top:44px;scroll-margin-top:90px" aria-labelledby="messages-title">
       <div>
-        <h3 id="messages-title">Messages: text, files, voice and video</h3>
-        <p class="intro" style="font-size:16px;margin-bottom:18px">Invite someone to connect, then message them right inside VodoMation. Send a screenshot or a file, switch to a one-to-one voice or video call when typing is slower, and find call activity in the same conversation.</p>
+        <h3 id="messages-title">Messages: text, files, voice, video and screen sharing</h3>
+        <p class="intro" style="font-size:16px;margin-bottom:18px">Invite someone to connect, then message them right inside VodoMation. Send a screenshot or a file, switch to a one-to-one voice or video call when typing is slower, share your screen during the call, and find call activity in the same conversation.</p>
       </div>
       <figure><div class="frame"><img src="img/messages-demo.webp" width="1672" height="941" loading="lazy" alt="VodoMation Messages mockup showing a conversation, a PDF attachment, and voice and video call controls"><div class="hud"><span>Messages</span></div></div><figcaption>Illustrative mockup with fictional contacts and messages.</figcaption></figure>
+    </div>
+    <div id="modules" class="split reveal" style="margin-top:44px;scroll-margin-top:90px" aria-labelledby="modules-title">
+      <figure style="align-self:start"><div class="frame"><img src="img/pro/module-lighthouse.webp" width="1115" height="975" loading="lazy" alt="The Lighthouse module: a 13-LED lighthouse and relay driven by live agent activity, with brightness, meter speed and device connection settings"><div class="hud"><span>Module · Lighthouse</span></div></div><figcaption>A hardware module: thirteen LEDs and a relay on an ESP32, following live agent activity.</figcaption></figure>
+      <div>
+        <h3 id="modules-title">Modules: build your own piece of the app</h3>
+        <p class="intro" style="font-size:16px;margin-bottom:18px">Ask Vodo for a module in the chat and it builds it, installs it and turns it on. A module can be a widget floating on your desktop, a screen of its own, a background service, or new tools for Vodo. Each one runs sandboxed with only the permissions it declares, and the Modules screen shows what it may do, so you can change it, share it or remove it.</p>
+        <ul class="points">
+          <li><b>Live activity for everything:</b> the same live activity that drives the 3D world reaches modules too. Which agent is thinking, which tool it runs, builds, approvals and Live voice, across every chat, team and background job, whether the world is open or not.</li>
+          <li><b>Out to hardware:</b> send that activity to a device on your network. Status lights, LED strips, relays, displays or a robot can show what your agents are doing.</li>
+          <li><b>Hardware that controls the app:</b> with the controls permission, a module can press VodoMation's buttons, flip its switches, turn its sliders, send keyboard shortcuts and move focus around. Build your own keyboard, button panel, knobs or encoder to drive the app.</li>
+          <li><b>More than lights:</b> a module can chat with Vodo, call your MCP servers, use your mail or calendar accounts, lend Vodo new tools and keep its own settings. It only reaches the network addresses you approve.</li>
+          <li><b>Share them:</b> send a module to someone else, or install one from a file or a folder.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -461,18 +491,21 @@ const F = [
  ['Workspace','One-click Build','Saved build command with versioning, live progress and error reporting.'],
  ['Workspace','Code map','A map of the project. Click a node and ask about it.'],
  ['Workspace','Selection as context','Highlight code to explain, rethink or change it.'],
- ['Workspace','Preview','Run the project’s own app inside Vo-Coder and split it beside the chat.'],
+ ['Workspace','Preview','Run the project’s own app inside VodoMation and split it beside the chat.'],
  ['Workspace','Terminal','A real terminal docked in the workspace.'],
  ['Workspace','Split views','Up to 16 panes side by side.'],
  ['Workspace','Documents & chat files','Every file a chat produced, in one sidebar.'],
  ['Workspace','Vodo’s browser','A browser the agent drives beside the chat, with a media player.'],
  ['Workspace','File-drop boxes','Drop invoices, receipts, contracts or lessons and get an automatic overview.'],
  ['Workspace','Office files','Read, create and edit Word, Excel and PowerPoint.'],
+ ['Workspace','Settings on one page','Every setting on one searchable page, with a guided tutorial.'],
  ['Workspace','UI zoom & Icelandic','Zoom the whole UI. Every screen is in English and Icelandic.'],
  // Team
  ['AI team','18 providers','ChatGPT sign-in, cloud APIs, local models and coding CLIs.'],
  ['AI team','ChatGPT sign-in','Use your ChatGPT Plus, Pro or Business plan directly, without an API key or Codex CLI.'],
- ['AI team','Local models','Ollama, LM Studio, llama.cpp and FLM (NPU), with many endpoints.'],
+ ['AI team','Local models','Ollama, LM Studio, llama.cpp, Strata and FLM (NPU), with many endpoints.'],
+ ['AI team','Local models page','The running model, every server across your machines, CPU, memory and GPU readings, and a coding benchmark.'],
+ ['AI team','Local model learning','Experimental: local models save what worked as their own tools and notes, measured before and after learning.'],
  ['AI team','Tool categories','Small models open one area of tools at a time instead of the whole list.'],
  ['AI team','Tool scripts','Several tools in one step from a sandboxed script, each call still approved.'],
  ['AI team','Coding CLIs as agents','Claude Code, Codex, OpenCode, Kimi, Muse and Antigravity on their own login.'],
@@ -505,7 +538,7 @@ const F = [
  ['Studios','Blender pipeline','Vodo runs Blender Python and the result comes back into the studio.'],
  ['Studios','Visualizer','A live visual stage with layers, sliders, saved scenes and second-display output.'],
  ['Studios','Image canvas','Layered artwork for posters and social graphics.'],
- ['Studios','Label & dieline','Packaging labels with barcode, 3D mockup and print dieline.'],
+ ['Studios','Label & dieline','Packaging labels with layers, barcodes, templates, container setup, 3D mockup and print dieline.'],
  ['Studios','Web page live edit','Edit a real website on the page, links included.'],
  ['Studios','Web agent tools','Agents add pages, edit elements and place images, with shared undo.'],
  ['Studios','Image & video generation','From the chat, saved into the project.'],
@@ -527,7 +560,7 @@ const F = [
  ['Beyond','Remote & self-hosted','Run the agent headless in Docker on a homelab or cloud host.'],
  ['Beyond','Coordinator mode','Vodo dispatches tasks to other workstations and VMs.'],
  ['Beyond','Phone pairing','Connect the mobile app with private, encrypted connections.'],
- ['Beyond','Vo-Calling & Messages','Direct messages, file attachments, and one-to-one voice and video calls with connected people.'],
+ ['Beyond','Vo-Calling & Messages','Direct messages, file attachments, and one-to-one voice and video calls with screen sharing.'],
  ['Beyond','Telegram','Talk to Vodo, approve tool calls and start projects from your phone.'],
  ['Beyond','Browser control','The agent opens, reads, clicks and types in its own browser.'],
  ['Beyond','Computer control','Desktop control on Windows, when you switch it on.'],
@@ -540,7 +573,10 @@ const F = [
  // Extend
  ['Extend','Modules','Ask Vodo to build widgets, screens, windows, services or agent tools.'],
  ['Extend','Hardware status lights','Modules can drive LEDs, strips and displays from live agent activity.'],
- ['Extend','Hardware controllers','Buttons, knobs and encoders that operate VodoMation.'],
+ ['Extend','Hardware controllers','Custom keyboards, button panels, knobs and encoders that press buttons, set switches and sliders, and send shortcuts in VodoMation.'],
+ ['Extend','Module activity stream','The same live activity that drives the 3D world, across every chat, team and background job.'],
+ ['Extend','Module connections','Modules can chat with Vodo, call MCP servers, use mail or calendar accounts and lend Vodo new tools.'],
+ ['Extend','Share modules','Send a module to someone, or install one from a file or folder.'],
  ['Extend','Skills','Import Claude-style skills from a folder or GitHub link. Summon with /.'],
  ['Extend','MCP servers','Connect any MCP tool or service.'],
  ['Extend','Permissions','Auto, Plan and Manual modes, module grants and keychain secrets.']
