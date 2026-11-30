@@ -382,11 +382,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div class="grid2" style="gap:12px">
         <div class="tile"><div class="t-head"><span class="t-title">Live voice</span></div><p>Talk back and forth while Vodo works: open his browser, go full screen, play music, change settings.</p></div>
         <div class="tile"><div class="t-head"><span class="t-title">Coordinator mode</span></div><p>Vodo sends tasks to your other workstations and VMs, moves files and forwards their approvals to you. <a href="#connected-vodos">Meet Connected Vodos &darr;</a></p></div>
-        <div class="tile"><div class="t-head"><span class="t-title">Phone &amp; Vo-Calling</span></div><p>Pair your phone over encrypted private connections, with Messages and video calls.</p></div>
+        <div class="tile"><div class="t-head"><span class="t-title">Phone &amp; Vo-Calling</span></div><p>Pair your phone over an encrypted connection. <a href="#messages">See Messages and calling &darr;</a></p></div>
         <div class="tile"><div class="t-head"><span class="t-title">Smart home twin</span></div><p>The Vodomation hub: a 3D house, live device readings, Zigbee, MQTT, automations and energy.</p></div>
       </div>
     </div>
     <figure class="reveal" style="margin-top:34px"><div class="frame"><img src="img/pro/settings.png" alt="Settings: models, knowledge, tools, workspace, system"><div class="hud"><span>Settings</span></div></div><figcaption>Everything on one page, with a tutorial to walk you through it.</figcaption></figure>
+    <div id="messages" class="split rev" style="margin-top:44px;scroll-margin-top:90px" aria-labelledby="messages-title">
+      <div>
+        <h3 id="messages-title">Messages: text, files, voice and video</h3>
+        <p class="intro" style="font-size:16px;margin-bottom:18px">Invite someone to connect, then message them right inside VodoMation. Send a screenshot or a file, switch to a one-to-one voice or video call when typing is slower, and find call activity in the same conversation.</p>
+      </div>
+      <figure><div class="frame"><img src="img/messages-demo.webp" width="1672" height="941" loading="lazy" alt="VodoMation Messages mockup showing a conversation, a PDF attachment, and voice and video call controls"><div class="hud"><span>Messages</span></div></div><figcaption>Illustrative mockup with fictional contacts and messages.</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -520,7 +527,7 @@ const F = [
  ['Beyond','Remote & self-hosted','Run the agent headless in Docker on a homelab or cloud host.'],
  ['Beyond','Coordinator mode','Vodo dispatches tasks to other workstations and VMs.'],
  ['Beyond','Phone pairing','Connect the mobile app with private, encrypted connections.'],
- ['Beyond','Vo-Calling & Messages','Private messaging and video calls between your devices.'],
+ ['Beyond','Vo-Calling & Messages','Direct messages, file attachments, and one-to-one voice and video calls with connected people.'],
  ['Beyond','Telegram','Talk to Vodo, approve tool calls and start projects from your phone.'],
  ['Beyond','Browser control','The agent opens, reads, clicks and types in its own browser.'],
  ['Beyond','Computer control','Desktop control on Windows, when you switch it on.'],
